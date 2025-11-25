@@ -5,4 +5,10 @@ build/
 nbproject/
 .sconsign.dblite
 loanCalculator
-moc*.cc
+moc*.c
+
+# Added by you for assignment
+*.o
+*.exe
+calc
+*.obj
