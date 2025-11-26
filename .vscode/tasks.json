@@ -1,0 +1,28 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build tests",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-g",
+                "${workspaceFolder}/tests/*.cpp",  // aapke test files
+                "-o",
+                "${workspaceFolder}/tests/test_executable.exe",
+                "-I",
+                "C:/Users/Dubai Tech/vcpkg/installed/x64-windows/include",
+                "-L",
+                "C:/Users/Dubai Tech/vcpkg/installed/x64-windows/lib",
+                "-lgtest",
+                "-lgtest_main",
+                "-pthread"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}

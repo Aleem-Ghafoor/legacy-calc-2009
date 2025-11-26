@@ -1,0 +1,271 @@
+\doxysection{Loan\+Calculator Class Reference}
+\hypertarget{class_loan_calculator}{}\label{class_loan_calculator}\index{LoanCalculator@{LoanCalculator}}
+
+
+Handles loan calculations including EMI, balance, and loan details.  
+
+
+
+
+{\ttfamily \#include $<$Loan.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{class_loan_calculator_ac0aaacedddaf22970299cbece86e46b4}{set\+Amount}} (double amount)
+\begin{DoxyCompactList}\small\item\em Set the loan principal amount. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_loan_calculator_a70869d1e788fcc2c4e72a36e8042d302}{set\+Interest}} (double interest)
+\begin{DoxyCompactList}\small\item\em Set the interest rate. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_loan_calculator_aa09599d737a84089b201bf7693982815}{set\+Payment}} (double payment)
+\begin{DoxyCompactList}\small\item\em Set the monthly payment amount. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_loan_calculator_ad5e27f1491c9f67e7a179b158b2113d5}{set\+Period\+Total}} (int months)
+\begin{DoxyCompactList}\small\item\em Set the total loan period. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_loan_calculator_aea5a7ff22cc73f3e0452fea890129d36}{set\+Period\+Elapsed}} (int months)
+\begin{DoxyCompactList}\small\item\em Set elapsed period (how many months passed) \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_loan_calculator_a7f4d35bab239d5de51bc5d20c3b7712c}{set\+Initial\+Payment}} (double initial)
+\begin{DoxyCompactList}\small\item\em Set initial payment made at loan start. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_loan_calculator_a2523d264f4fde09414543d146f7a5090}{set\+Opening\+Fee}} (double fee)
+\begin{DoxyCompactList}\small\item\em Set fixed opening fee. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_loan_calculator_ab0351f3e5e92a58bf4f6a7af1c0dbd63}{set\+Opening\+Percent}} (double percent)
+\begin{DoxyCompactList}\small\item\em Set opening fee as a percentage. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{class_loan_calculator_abb0bfd99eba5039cfb6f3585d91fdbd9}{calculate\+Loan\+Balance}} ()
+\begin{DoxyCompactList}\small\item\em Calculate current loan balance. \end{DoxyCompactList}\item 
+double \mbox{\hyperlink{class_loan_calculator_a80f417c4cb222c5df3ba8fb58f09cb23}{calculate\+Payment}} ()
+\begin{DoxyCompactList}\small\item\em Calculate monthly EMI payment. \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{class_loan_calculator_a3302b9c0a986b166497fb1fe1d9733a5}{to\+String}} ()
+\begin{DoxyCompactList}\small\item\em Generate a formatted string of loan details. \end{DoxyCompactList}\item 
+\Hypertarget{class_loan_calculator_a7fdf141626364cce171162ecd118b962}\label{class_loan_calculator_a7fdf141626364cce171162ecd118b962} 
+void {\bfseries set\+Amount} (double A)
+\item 
+\Hypertarget{class_loan_calculator_a0846f68967e270c439ff95eb973cd74d}\label{class_loan_calculator_a0846f68967e270c439ff95eb973cd74d} 
+void {\bfseries set\+Initial\+Payment} (double A)
+\item 
+\Hypertarget{class_loan_calculator_a5a2f57c03bac22bd98085ad59163d4b5}\label{class_loan_calculator_a5a2f57c03bac22bd98085ad59163d4b5} 
+void {\bfseries set\+Interest} (double i)
+\item 
+\Hypertarget{class_loan_calculator_af82959854569e89819a6ed2702ef29df}\label{class_loan_calculator_af82959854569e89819a6ed2702ef29df} 
+void {\bfseries set\+Payment} (double P)
+\item 
+\Hypertarget{class_loan_calculator_ae92ab15989a99151c642d31e7b52b6e0}\label{class_loan_calculator_ae92ab15989a99151c642d31e7b52b6e0} 
+void {\bfseries set\+Period\+Total} (int N)
+\item 
+\Hypertarget{class_loan_calculator_ab82003e37891fe2892bc020343208ec4}\label{class_loan_calculator_ab82003e37891fe2892bc020343208ec4} 
+void {\bfseries set\+Period\+Elapsed} (int n)
+\item 
+\Hypertarget{class_loan_calculator_a2523d264f4fde09414543d146f7a5090}\label{class_loan_calculator_a2523d264f4fde09414543d146f7a5090} 
+void {\bfseries set\+Opening\+Fee} (double fee)
+\item 
+\Hypertarget{class_loan_calculator_a52c5d54ee82d7d56c7546edbe5be2394}\label{class_loan_calculator_a52c5d54ee82d7d56c7546edbe5be2394} 
+void {\bfseries set\+Opening\+Percent} (double pct)
+\item 
+\Hypertarget{class_loan_calculator_abb0bfd99eba5039cfb6f3585d91fdbd9}\label{class_loan_calculator_abb0bfd99eba5039cfb6f3585d91fdbd9} 
+double {\bfseries calculate\+Loan\+Balance} ()
+\item 
+\Hypertarget{class_loan_calculator_a80f417c4cb222c5df3ba8fb58f09cb23}\label{class_loan_calculator_a80f417c4cb222c5df3ba8fb58f09cb23} 
+double {\bfseries calculate\+Payment} ()
+\item 
+\Hypertarget{class_loan_calculator_a3302b9c0a986b166497fb1fe1d9733a5}\label{class_loan_calculator_a3302b9c0a986b166497fb1fe1d9733a5} 
+std\+::string {\bfseries to\+String} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Handles loan calculations including EMI, balance, and loan details. 
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{class_loan_calculator_abb0bfd99eba5039cfb6f3585d91fdbd9}\index{LoanCalculator@{LoanCalculator}!calculateLoanBalance@{calculateLoanBalance}}
+\index{calculateLoanBalance@{calculateLoanBalance}!LoanCalculator@{LoanCalculator}}
+\doxysubsubsection{\texorpdfstring{calculateLoanBalance()}{calculateLoanBalance()}}
+{\footnotesize\ttfamily \label{class_loan_calculator_abb0bfd99eba5039cfb6f3585d91fdbd9} 
+double Loan\+Calculator\+::calculate\+Loan\+Balance (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Calculate current loan balance. 
+
+\begin{DoxyReturn}{Returns}
+Remaining loan balance 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & if internal state invalid \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_loan_calculator_a80f417c4cb222c5df3ba8fb58f09cb23}\index{LoanCalculator@{LoanCalculator}!calculatePayment@{calculatePayment}}
+\index{calculatePayment@{calculatePayment}!LoanCalculator@{LoanCalculator}}
+\doxysubsubsection{\texorpdfstring{calculatePayment()}{calculatePayment()}}
+{\footnotesize\ttfamily \label{class_loan_calculator_a80f417c4cb222c5df3ba8fb58f09cb23} 
+double Loan\+Calculator\+::calculate\+Payment (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Calculate monthly EMI payment. 
+
+\begin{DoxyReturn}{Returns}
+EMI amount 
+\end{DoxyReturn}
+\Hypertarget{class_loan_calculator_ac0aaacedddaf22970299cbece86e46b4}\index{LoanCalculator@{LoanCalculator}!setAmount@{setAmount}}
+\index{setAmount@{setAmount}!LoanCalculator@{LoanCalculator}}
+\doxysubsubsection{\texorpdfstring{setAmount()}{setAmount()}}
+{\footnotesize\ttfamily \label{class_loan_calculator_ac0aaacedddaf22970299cbece86e46b4} 
+void Loan\+Calculator\+::set\+Amount (\begin{DoxyParamCaption}\item[{double}]{amount}{}\end{DoxyParamCaption})}
+
+
+
+Set the loan principal amount. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em amount} & Principal amount (must be positive) \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & if amount \texorpdfstring{$<$}{<}= 0 \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_loan_calculator_a7f4d35bab239d5de51bc5d20c3b7712c}\index{LoanCalculator@{LoanCalculator}!setInitialPayment@{setInitialPayment}}
+\index{setInitialPayment@{setInitialPayment}!LoanCalculator@{LoanCalculator}}
+\doxysubsubsection{\texorpdfstring{setInitialPayment()}{setInitialPayment()}}
+{\footnotesize\ttfamily \label{class_loan_calculator_a7f4d35bab239d5de51bc5d20c3b7712c} 
+void Loan\+Calculator\+::set\+Initial\+Payment (\begin{DoxyParamCaption}\item[{double}]{initial}{}\end{DoxyParamCaption})}
+
+
+
+Set initial payment made at loan start. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em initial} & Initial payment (\texorpdfstring{$>$}{>}=0) \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_loan_calculator_a70869d1e788fcc2c4e72a36e8042d302}\index{LoanCalculator@{LoanCalculator}!setInterest@{setInterest}}
+\index{setInterest@{setInterest}!LoanCalculator@{LoanCalculator}}
+\doxysubsubsection{\texorpdfstring{setInterest()}{setInterest()}}
+{\footnotesize\ttfamily \label{class_loan_calculator_a70869d1e788fcc2c4e72a36e8042d302} 
+void Loan\+Calculator\+::set\+Interest (\begin{DoxyParamCaption}\item[{double}]{interest}{}\end{DoxyParamCaption})}
+
+
+
+Set the interest rate. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em interest} & Annual interest rate in percent (must be \texorpdfstring{$>$}{>}= 0) \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & if interest \texorpdfstring{$<$}{<} 0 \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_loan_calculator_a2523d264f4fde09414543d146f7a5090}\index{LoanCalculator@{LoanCalculator}!setOpeningFee@{setOpeningFee}}
+\index{setOpeningFee@{setOpeningFee}!LoanCalculator@{LoanCalculator}}
+\doxysubsubsection{\texorpdfstring{setOpeningFee()}{setOpeningFee()}}
+{\footnotesize\ttfamily \label{class_loan_calculator_a2523d264f4fde09414543d146f7a5090} 
+void Loan\+Calculator\+::set\+Opening\+Fee (\begin{DoxyParamCaption}\item[{double}]{fee}{}\end{DoxyParamCaption})}
+
+
+
+Set fixed opening fee. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em fee} & Fixed fee amount (\texorpdfstring{$>$}{>}=0) \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_loan_calculator_ab0351f3e5e92a58bf4f6a7af1c0dbd63}\index{LoanCalculator@{LoanCalculator}!setOpeningPercent@{setOpeningPercent}}
+\index{setOpeningPercent@{setOpeningPercent}!LoanCalculator@{LoanCalculator}}
+\doxysubsubsection{\texorpdfstring{setOpeningPercent()}{setOpeningPercent()}}
+{\footnotesize\ttfamily \label{class_loan_calculator_ab0351f3e5e92a58bf4f6a7af1c0dbd63} 
+void Loan\+Calculator\+::set\+Opening\+Percent (\begin{DoxyParamCaption}\item[{double}]{percent}{}\end{DoxyParamCaption})}
+
+
+
+Set opening fee as a percentage. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em percent} & Percentage (\texorpdfstring{$>$}{>}=0) \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_loan_calculator_aa09599d737a84089b201bf7693982815}\index{LoanCalculator@{LoanCalculator}!setPayment@{setPayment}}
+\index{setPayment@{setPayment}!LoanCalculator@{LoanCalculator}}
+\doxysubsubsection{\texorpdfstring{setPayment()}{setPayment()}}
+{\footnotesize\ttfamily \label{class_loan_calculator_aa09599d737a84089b201bf7693982815} 
+void Loan\+Calculator\+::set\+Payment (\begin{DoxyParamCaption}\item[{double}]{payment}{}\end{DoxyParamCaption})}
+
+
+
+Set the monthly payment amount. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em payment} & Monthly EMI (must be \texorpdfstring{$>$}{>}= 0) \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & if payment \texorpdfstring{$<$}{<} 0 \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_loan_calculator_aea5a7ff22cc73f3e0452fea890129d36}\index{LoanCalculator@{LoanCalculator}!setPeriodElapsed@{setPeriodElapsed}}
+\index{setPeriodElapsed@{setPeriodElapsed}!LoanCalculator@{LoanCalculator}}
+\doxysubsubsection{\texorpdfstring{setPeriodElapsed()}{setPeriodElapsed()}}
+{\footnotesize\ttfamily \label{class_loan_calculator_aea5a7ff22cc73f3e0452fea890129d36} 
+void Loan\+Calculator\+::set\+Period\+Elapsed (\begin{DoxyParamCaption}\item[{int}]{months}{}\end{DoxyParamCaption})}
+
+
+
+Set elapsed period (how many months passed) 
+
+
+\begin{DoxyParams}{Parameters}
+{\em months} & Elapsed months (\texorpdfstring{$>$}{>}=0 and \texorpdfstring{$<$}{<}= total period) \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & if invalid \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_loan_calculator_ad5e27f1491c9f67e7a179b158b2113d5}\index{LoanCalculator@{LoanCalculator}!setPeriodTotal@{setPeriodTotal}}
+\index{setPeriodTotal@{setPeriodTotal}!LoanCalculator@{LoanCalculator}}
+\doxysubsubsection{\texorpdfstring{setPeriodTotal()}{setPeriodTotal()}}
+{\footnotesize\ttfamily \label{class_loan_calculator_ad5e27f1491c9f67e7a179b158b2113d5} 
+void Loan\+Calculator\+::set\+Period\+Total (\begin{DoxyParamCaption}\item[{int}]{months}{}\end{DoxyParamCaption})}
+
+
+
+Set the total loan period. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em months} & Total number of months (must be \texorpdfstring{$>$}{>} 0) \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Exceptions}
+{\em std\+::invalid\+\_\+argument} & if months \texorpdfstring{$<$}{<}= 0 \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_loan_calculator_a3302b9c0a986b166497fb1fe1d9733a5}\index{LoanCalculator@{LoanCalculator}!toString@{toString}}
+\index{toString@{toString}!LoanCalculator@{LoanCalculator}}
+\doxysubsubsection{\texorpdfstring{toString()}{toString()}}
+{\footnotesize\ttfamily \label{class_loan_calculator_a3302b9c0a986b166497fb1fe1d9733a5} 
+std\+::string Loan\+Calculator\+::to\+String (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption})}
+
+
+
+Generate a formatted string of loan details. 
+
+\begin{DoxyReturn}{Returns}
+String containing loan info 
+\end{DoxyReturn}
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+Loan.\+h\item 
+Loan\+\_\+old.\+h\item 
+Loan.\+cpp\end{DoxyCompactItemize}

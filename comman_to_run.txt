@@ -1,0 +1,1 @@
+g++ tests/LoanTest.cpp src/Loan.cpp -I src -o LoanTests.exe && LoanTests.exe

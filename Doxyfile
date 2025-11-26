@@ -1,0 +1,28 @@
+# Basic settings
+PROJECT_NAME           = "Loan Calculator"
+PROJECT_NUMBER         = 1.0
+PROJECT_BRIEF          = "Advanced Loan EMI Calculator with Financial Analytics"
+
+# Input settings
+INPUT                  = ./
+RECURSIVE              = YES
+FILE_PATTERNS          = *.h *.cpp *.c
+
+# Output settings
+OUTPUT_DIRECTORY       = docs/
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+
+# Source code browsing
+SOURCE_BROWSER         = YES
+INLINE_SOURCES         = YES
+
+# Extract settings
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+
+# HTML output
+HTML_OUTPUT            = html
+HTML_FILE_EXTENSION    = .html
+GENERATE_TREEVIEW      = YES

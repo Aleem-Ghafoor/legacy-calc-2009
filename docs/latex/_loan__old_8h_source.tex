@@ -1,0 +1,49 @@
+\doxysection{Loan\+\_\+old.\+h}
+\hypertarget{_loan__old_8h_source}{}\label{_loan__old_8h_source}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ LOAN\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ LOAN\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <stdexcept>}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00007\ \textcolor{keyword}{class\ }\mbox{\hyperlink{class_loan_calculator}{LoanCalculator}}}
+\DoxyCodeLine{00008\ \{}
+\DoxyCodeLine{00009\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00010\ \ \ \ \ \mbox{\hyperlink{class_loan_calculator}{LoanCalculator}}()\ :}
+\DoxyCodeLine{00011\ \ \ \ \ \ \ \ \ amount\_(0),\ initialPayment\_(0),\ interest\_(0),\ interestPeriodic\_(0),}
+\DoxyCodeLine{00012\ \ \ \ \ \ \ \ \ payment\_(0),\ periodTotal\_(0),\ periodElapsed\_(0),}
+\DoxyCodeLine{00013\ \ \ \ \ \ \ \ \ openingFee\_(0),\ openingPercent\_(0)\ \{\}}
+\DoxyCodeLine{00014\ }
+\DoxyCodeLine{00015\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_loan_calculator_ac0aaacedddaf22970299cbece86e46b4}{setAmount}}(\textcolor{keywordtype}{double}\ A)\ \{}
+\DoxyCodeLine{00016\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(A\ <=\ 0)\ \textcolor{keywordflow}{throw}\ std::invalid\_argument(\textcolor{stringliteral}{"{}Amount\ must\ be\ positive"{}});}
+\DoxyCodeLine{00017\ \ \ \ \ \ \ \ \ amount\_\ =\ A;}
+\DoxyCodeLine{00018\ \ \ \ \ \}}
+\DoxyCodeLine{00019\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_loan_calculator_a7f4d35bab239d5de51bc5d20c3b7712c}{setInitialPayment}}(\textcolor{keywordtype}{double}\ A)\ \{\ initialPayment\_\ =\ A;\ \}}
+\DoxyCodeLine{00020\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_loan_calculator_a70869d1e788fcc2c4e72a36e8042d302}{setInterest}}(\textcolor{keywordtype}{double}\ i)\ \{}
+\DoxyCodeLine{00021\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(i\ <\ 0)\ \textcolor{keywordflow}{throw}\ std::invalid\_argument(\textcolor{stringliteral}{"{}Interest\ cannot\ be\ negative"{}});}
+\DoxyCodeLine{00022\ \ \ \ \ \ \ \ \ interest\_\ =\ i;}
+\DoxyCodeLine{00023\ \ \ \ \ \ \ \ \ interestPeriodic\_\ =\ i/100.0/12.0;}
+\DoxyCodeLine{00024\ \ \ \ \ \}}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_loan_calculator_aa09599d737a84089b201bf7693982815}{setPayment}}(\textcolor{keywordtype}{double}\ P)\ \{}
+\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}(P\ <=\ 0)\ \textcolor{keywordflow}{throw}\ std::invalid\_argument(\textcolor{stringliteral}{"{}Payment\ must\ be\ positive"{}});}
+\DoxyCodeLine{00027\ \ \ \ \ \ \ \ \ payment\_\ =\ P;}
+\DoxyCodeLine{00028\ \ \ \ \ \}}
+\DoxyCodeLine{00029\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_loan_calculator_ad5e27f1491c9f67e7a179b158b2113d5}{setPeriodTotal}}(\textcolor{keywordtype}{int}\ N)\ \{\ periodTotal\_\ =\ N;\ \}}
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_loan_calculator_aea5a7ff22cc73f3e0452fea890129d36}{setPeriodElapsed}}(\textcolor{keywordtype}{int}\ n)\ \{\ periodElapsed\_\ =\ n;\ \}}
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_loan_calculator_a2523d264f4fde09414543d146f7a5090}{setOpeningFee}}(\textcolor{keywordtype}{double}\ fee)\ \{\ openingFee\_\ =\ fee;\ \}}
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{class_loan_calculator_ab0351f3e5e92a58bf4f6a7af1c0dbd63}{setOpeningPercent}}(\textcolor{keywordtype}{double}\ pct)\ \{\ openingPercent\_\ =\ pct;\ \}}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_loan_calculator_abb0bfd99eba5039cfb6f3585d91fdbd9}{calculateLoanBalance}}();}
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{keywordtype}{double}\ \mbox{\hyperlink{class_loan_calculator_a80f417c4cb222c5df3ba8fb58f09cb23}{calculatePayment}}();}
+\DoxyCodeLine{00036\ \ \ \ \ std::string\ \mbox{\hyperlink{class_loan_calculator_a3302b9c0a986b166497fb1fe1d9733a5}{toString}}();}
+\DoxyCodeLine{00037\ }
+\DoxyCodeLine{00038\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00039\ \ \ \ \ \textcolor{keywordtype}{double}\ amount\_,\ initialPayment\_,\ interest\_,\ interestPeriodic\_,\ payment\_;}
+\DoxyCodeLine{00040\ \ \ \ \ \textcolor{keywordtype}{int}\ periodTotal\_,\ periodElapsed\_;}
+\DoxyCodeLine{00041\ \ \ \ \ \textcolor{keywordtype}{double}\ openingFee\_,\ openingPercent\_;}
+\DoxyCodeLine{00042\ \};}
+\DoxyCodeLine{00043\ }
+\DoxyCodeLine{00044\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}
